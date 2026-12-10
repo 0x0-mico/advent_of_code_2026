@@ -1,1 +1,0 @@
-((Instruction, Instruction, Instruction, Instruction, Instruction, Instruction), std::option::Option<{integer}>)
